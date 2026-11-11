@@ -64,7 +64,7 @@
 <footer>
   蓝兔 · 三人行工作室 · 收藏夹 v0.2<br>
   本页只收录公网可访问的链接；校内离线副本另存 NAS，不在此写内网地址。<br>
-  版权：PhET 仿真是 CC BY-NC 4.0（非商业、需署名），本页只做链接索引，不镜像分发；铜匠实验室 CC BY-NC 4.0，GeoGebra 教育场景免费。
+  版权：PhET 仿真是 CC BY-NC 4.0（非商业、需署名），本页只做链接索引，不镜像分发；铜匠实验室 CC BY-NC 4.0，GeoGebra 教育场景免费，OpenMAIC 与 DeepTutor 为开源项目（MIT 等，以各自仓库为准）。
 </footer>
 
 <a id="pf-home" href="../../" aria-label="返回蓝兔数字教学作品集" title="返回作品集（Alt+←）"><span class="pf-ar">&larr;</span><span class="pf-tx">作品集</span></a>
@@ -108,6 +108,10 @@ const BOOKMARKS = [
     why:'赛课课件要嵌网页、要压体积时，一步到位。',
     url:'https://youliaoppt.com', date:'2026-11-09' },
 
+  { cat:'tool', icon:'🎓', title:'DeepTutor', note:'港大 HKUDS 开源的个性化学习伴侣，八个模块：工作区、对话、日历、笔记本、学习、资料、伙伴、个性化。pip 或 Docker 装在自己电脑上跑，数据不出本机。',
+    why:'想给自己搭一个能长期跟着学的 AI 助手时，先照它的模块划分想清楚到底要什么。',
+    url:'https://deeptutor.info/zh-cn/', date:'2026-11-11', st:'todo' },
+
   { cat:'make', icon:'🌆', title:'仪绘士 · 画境长廊', note:'一位创作者的 Three.js 场景陈列馆：千人实时小镇、托斯卡纳中世纪城镇、大教堂复原、水墨村落，全部浏览器实时渲染。不是教学资源库。',
     why:'做 3D 学件前先来看它，知道纯代码能把网页做到什么程度——技术标尺与灵感来源。',
     url:'https://www.yihuishi.com', date:'2026-11-09' },
@@ -116,6 +120,11 @@ const BOOKMARKS = [
     why:'参考它把 3D 交互塞进单个 HTML 的做法——正是我做学件的路子。',
     url:'https://lab.tongjiang.app', date:'2026-11-09', st:'check',
     links:[['GitHub 仓库','https://github.com/smithjohn78390/tongjiang-lab']] },
+
+  { cat:'make', icon:'🎬', title:'OpenMAIC 多智能体互动课堂', note:'清华 THU-MAIC 出品，MIT 开源。丢一个 PDF 或一句话，生成一整节课：幻灯带配音与板书、测验、交互模拟、PBL，可导出 PPTX 或 HTML。另提供 skill 包，可直接导入 WorkBuddy。',
+    why:'做跨学科互动学件时，让它先出一版带测验和模拟的课，我在上面改，比从空白页开始快。',
+    url:'https://open.maic.chat/home', date:'2026-11-11', st:'todo',
+    links:[['GitHub 仓库','https://github.com/THU-MAIC/OpenMAIC']] },
 
   /* 新收藏从这里往下加 */
 ];
