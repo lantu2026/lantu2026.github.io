@@ -133,8 +133,49 @@
         .nav-dot { flex-shrink: 0; padding: 4px 10px; border-radius: 20px; font-size: 0.66rem; color: rgba(180,240,210,0.6); cursor: pointer; border: 1px solid transparent; transition: all 0.2s; white-space: nowrap; }
         .nav-dot:hover { color: #6CF0C8; background: rgba(80,180,255,0.15); }
         .nav-dot.active { background: rgba(80,180,255,0.25); border-color: rgba(80,180,255,0.5); color: #4Fb8FF; font-weight: 700; }
-        .chapter-label { font-size: 0.78rem; color: #4Fb8FF; font-weight: 700; letter-spacing: 3px; margin-bottom: 0.4rem; text-transform: uppercase; }
+        .chapter-label { font-size: 0.78rem; color: #4Fb8FF; font-weight: 700; letter-spacing: 3px; margin-bottom: 0.4rem; text-transform: uppercase; width: 100%; max-width: 1100px; margin-left: auto; margin-right: auto; text-align: left; box-sizing: border-box; }
         .big-quote { font-size: clamp(1.1rem, 3.2vw, 1.7rem); font-weight: 700; color: #6CF0C8; line-height: 1.6; max-width: 800px; margin: 0.5rem auto; font-style: italic; }
+
+        /* ===== 序章：原力觉醒 ===== */
+        .page-poster { padding: 0 !important; background: #05070F; }
+        .page-poster img { width: 100vw; height: 100vh; object-fit: contain; display: block; }
+        .bg-spark { background: radial-gradient(900px 520px at 8% 92%, rgba(255,163,64,0.16), transparent 62%), radial-gradient(1100px 700px at 92% 6%, rgba(79,220,239,0.16), transparent 64%), linear-gradient(160deg, #05070F 0%, #0A1120 50%, #060A14 100%); }
+        .bg-drive { background: radial-gradient(900px 600px at 88% 0%, rgba(79,184,255,0.16), transparent 62%), linear-gradient(150deg, #060b18 0%, #0b1226 55%, #070d1a 100%); }
+        .bg-src1 { background: radial-gradient(800px 520px at 6% 96%, rgba(255,183,71,0.10), transparent 62%), linear-gradient(150deg, #060b18 0%, #0a1020 55%, #070c16 100%); }
+        .bg-src2 { background: radial-gradient(800px 520px at 94% 4%, rgba(108,240,200,0.10), transparent 62%), linear-gradient(150deg, #060b18 0%, #0a1020 55%, #070c16 100%); }
+        .bg-rules { background: radial-gradient(1000px 620px at 50% -8%, rgba(79,220,239,0.18), transparent 62%), linear-gradient(160deg, #050a14 0%, #0a1020 55%, #060a12 100%); }
+
+        .hero-title { font-size: clamp(2.1rem, 6vw, 4.1rem); font-weight: 900; line-height: 1.1; letter-spacing: 0.02em; margin-bottom: 0.35rem; background: linear-gradient(100deg, #FFFFFF 0%, #FFFFFF 45%, #FFC24A 100%); background-clip: text; -webkit-background-clip: text; color: transparent; }
+        .hero-sub { font-size: clamp(0.85rem, 2vw, 1.15rem); color: #FFD98A; font-weight: 600; letter-spacing: 0.5em; margin-bottom: 1.7rem; text-indent: 0.5em; }
+        .spark-track { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 1.6rem; width: 100%; max-width: 1120px; margin: 0.3rem auto 0; }
+        .spark-track::before { content: ''; position: absolute; left: 0; right: 0; top: 6px; height: 1px; background: linear-gradient(90deg, rgba(255,179,71,0.85), rgba(108,240,200,0.55), rgba(79,184,255,0.08)); }
+        .spark-item { position: relative; padding-top: 1.6rem; text-align: left; }
+        .spark-item::before { content: ''; position: absolute; top: 0; left: 0; width: 13px; height: 13px; border-radius: 50%; background: #FFB347; box-shadow: 0 0 0 4px rgba(255,179,71,0.13), 0 0 16px rgba(255,179,71,0.85); }
+        .spark-item .era { display: block; font-size: 0.95rem; font-weight: 800; color: #FFC24A; letter-spacing: 2px; margin-bottom: 0.4rem; }
+        .spark-item p { font-size: 0.83rem; line-height: 1.8; color: rgba(226,233,246,0.86); margin: 0; max-width: none; }
+        .road-line { font-size: 0.86rem; line-height: 1.7; color: rgba(226,233,246,0.62); margin: 1.5rem auto 0; max-width: 950px; letter-spacing: 0.5px; }
+        .road-line strong { color: #6CF0C8; font-weight: 700; }
+
+        .dir-card { max-width: 268px; }
+        .dir-card .dir-slogan { font-size: 0.8rem; color: rgba(226,233,246,0.72); line-height: 1.7; margin-bottom: 0.55rem; }
+        .dir-card .dir-need { font-size: 0.79rem; color: #FFC98A; line-height: 1.65; border-top: 1px dashed rgba(255,179,71,0.3); padding-top: 0.5rem; margin: 0; }
+        .big-question { max-width: 1000px; width: 100%; margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px solid rgba(255,255,255,0.10); }
+        .big-question p { font-size: 0.86rem; color: rgba(226,233,246,0.6); margin-bottom: 0.3rem; }
+        .big-question .q { font-size: clamp(1.05rem, 2.6vw, 1.6rem); font-weight: 800; color: #F4F7FD; line-height: 1.55; margin: 0; }
+        .big-question .q em { color: #FFC24A; font-style: normal; }
+
+        .src-list { display: flex; flex-direction: column; gap: 0.55rem; width: 100%; max-width: 1120px; margin-top: 0.3rem; }
+        .src-item { display: flex; gap: 0.9rem; align-items: flex-start; background: rgba(15,22,45,0.52); border: 1px solid rgba(80,180,255,0.14); border-left: 3px solid rgba(255,179,71,0.68); border-radius: 1rem; padding: 0.6rem 1rem; text-align: left; transition: all 0.25s; }
+        .src-item:hover { background: rgba(30,40,70,0.75); border-left-color: #FFC24A; transform: translateX(4px); }
+        .src-no { font-family: 'Consolas', monospace; font-size: 0.95rem; font-weight: 800; color: #FFB347; min-width: 1.7rem; line-height: 1.5; }
+        .src-body h4 { font-size: 0.9rem; font-weight: 700; color: #EAF2FF; line-height: 1.55; margin-bottom: 0.12rem; }
+        .src-body h4 .arw { color: #4Fb8FF; margin: 0 0.18rem; }
+        .src-tag { display: inline-block; font-size: 0.66rem; font-weight: 600; color: #6CF0C8; border: 1px solid rgba(108,240,200,0.42); background: rgba(108,240,200,0.10); border-radius: 30px; padding: 1px 8px; margin-left: 0.35rem; vertical-align: middle; letter-spacing: 0.5px; }
+        .src-body p { font-size: 0.82rem; line-height: 1.72; color: rgba(226,233,246,0.8); margin: 0; max-width: none; }
+        .src-body .note { color: #FFC98A; font-size: 0.79rem; margin-top: 0.12rem; }
+        .src-body .note::before { content: '→ '; color: #FFB347; }
+
+        @media (max-width: 780px) { .spark-track { grid-template-columns: 1fr 1fr; gap: 1.2rem 1rem; } .spark-track::before { display: none; } .hero-sub { letter-spacing: 0.3em; } }
 
         table { width: 100%; max-width: 900px; border-collapse: separate; border-spacing: 0 6px; margin-top: 0.8rem; }
         th { background: rgba(80,180,255,0.18); color: #4Fb8FF; font-size: 0.82rem; padding: 0.5rem 0.9rem; font-weight: 700; text-align: left; }
@@ -153,14 +194,14 @@
 
 <div class="nav-bar" id="navBar"></div>
 <div class="hint" id="hintBar">🎯 键盘 → ← / 点击 / 滑动翻页</div>
-<div class="page-num" id="pageNum">1 / 20</div>
+<div class="page-num" id="pageNum">1 / 26</div>
 
 <!-- ===== P1 封面 ===== -->
 <div class="page active bg1" data-title="封面">
     <span class="subtitle anim-up delay-1">🛠️ 教师数字化工作 · 实战培训</span>
     <h1 class="anim-up delay-2">基于 WorkBuddy 的<br>教师数字化工作实战培训</h1>
     <p class="anim-up delay-3" style="font-size:1rem; letter-spacing:1px; margin-top:0.5rem;">
-        蓝兔 · 三人行工作室 &nbsp;|&nbsp; 培训时长：45–50 分钟
+        蓝兔 · 三人行工作室 &nbsp;|&nbsp; 培训时长：55–60 分钟
     </p>
     <p class="anim-up delay-4" style="font-size:0.85rem; color:rgba(180,240,210,0.6); margin-top:0.3rem;">
         从“会用 AI”到“AI 替你干”——说出要求、开始执行、交付完整成果
@@ -172,10 +213,186 @@
     </div>
 </div>
 
-<!-- ===== P2 内容概览 ===== -->
+<!-- ===== 序章-1 原力觉醒·海报 ===== -->
+<div class="page page-poster bg-spark" data-title="原力觉醒">
+    <img src="poster-spark.jpg" alt="原力觉醒 · AI 赋能 · 共赴创造之途">
+</div>
+
+<!-- ===== 序章-2 一条越走越亮的路 ===== -->
+<div class="page bg-spark" data-title="光之路">
+    <div class="chapter-label anim-up" style="text-align:center; max-width:1120px;">序章 · 原力觉醒</div>
+    <h1 class="hero-title anim-up delay-1">原力觉醒 · AI 赋能</h1>
+    <p class="hero-sub anim-up delay-2">共赴创造之途</p>
+    <div class="spark-track anim-in delay-2">
+        <div class="spark-item">
+            <span class="era">三十年前</span>
+            <p>指尖初次抚上电脑，第一张彩色图像缓缓打印——一点星火，就此在心底埋下。</p>
+        </div>
+        <div class="spark-item">
+            <span class="era">二十年前</span>
+            <p>亲手调试出专题网页，三人行工作室破土而生；市井面馆里，扫码支付点亮数字烟火。</p>
+        </div>
+        <div class="spark-item">
+            <span class="era">十余年前</span>
+            <p>与创客相遇，亲眼见证孩子们的三维设计斩获荣光，创造的种子向阳生长。</p>
+        </div>
+        <div class="spark-item">
+            <span class="era">最近几年</span>
+            <p>与 AI 相伴，遇见 WorkBuddy 那个“我帮你”的伙伴；HTML、小程序、GitHub、NAS，构想一一跑通。</p>
+        </div>
+    </div>
+    <p class="road-line anim-up delay-3">走下来才发现：<strong>换的是工具，变大的是能做的事</strong>；没换的，是那点“还想做成点什么”的心气。</p>
+    <div class="highlight-box amber anim-up delay-4" style="margin-top:1.1rem; text-align:center; max-width:1120px;">
+        <p style="font-size:clamp(0.95rem,2vw,1.2rem); color:#ffffff; line-height:1.75;">AI 让许许多多“不可能”，化作触手可及的现实。</p>
+        <p style="font-size:0.86rem; color:#FFD98A; margin-top:0.35rem; letter-spacing:1px;">前路漫漫，还有无数奇思妙想等待奔赴——来吧，让我们一起，携手同行。</p>
+    </div>
+</div>
+
+<!-- ===== 序章-3 内驱四向 ===== -->
+<div class="page bg-drive" data-title="内驱四向">
+    <div class="chapter-label anim-up">第一章 · 为什么是我先动手</div>
+    <h2 class="anim-up delay-1">🧭 内驱四向</h2>
+    <p class="anim-up delay-2" style="max-width:1000px;">把三十年横过来看：这八件事，<strong style="color:#FFC24A;">没有一件是从“我想学个新工具”开始的</strong>。真正推着我动手的，是这四个方向。</p>
+    <div class="row anim-in delay-2" style="gap:0.9rem; max-width:1120px;">
+        <div class="card dir-card">
+            <h3>🎯 任务驱动</h3>
+            <p class="dir-slogan">让学习看得见、做得完、有成就</p>
+            <p class="dir-need">落到手上：有一件非交不可的东西</p>
+        </div>
+        <div class="card dir-card">
+            <h3>🔍 问题导向</h3>
+            <p class="dir-slogan">让学习源于真问题、走向真探究</p>
+            <p class="dir-need">落到手上：有一个绕不过去的别扭</p>
+        </div>
+        <div class="card dir-card">
+            <h3>✨ 兴趣激发</h3>
+            <p class="dir-slogan">让孩子愿学、乐学、主动学</p>
+            <p class="dir-need">落到手上：有一件自己想做的小事</p>
+        </div>
+        <div class="card dir-card">
+            <h3>🤝 需求凝聚</h3>
+            <p class="dir-slogan">以学需、教需、发展需为根本动力</p>
+            <p class="dir-need">落到手上：有一个越来越大的需要</p>
+        </div>
+    </div>
+    <div class="big-question anim-up delay-4">
+        <p>这四个词，我们平时是用来要求学生的。</p>
+        <p class="q">可我们自己学 AI 的时候，是不是也在等一场<em>“培训”</em>？</p>
+    </div>
+</div>
+
+<!-- ===== 序章-4 八个源自 上 ===== -->
+<div class="page bg-src1" data-title="源自 ①-④">
+    <div class="chapter-label anim-up">第二章 · 八次“卡住了”</div>
+    <h2 class="anim-up delay-1">🔧 八个源自（上）</h2>
+    <p class="anim-up delay-2" style="max-width:1020px; margin-bottom:0.5rem;">每一条都不是“我想学个新工具”，而是“我卡住了，非得解决不可”。</p>
+    <div class="src-list anim-in delay-2">
+        <div class="src-item">
+            <div class="src-no">01</div>
+            <div class="src-body">
+                <h4>值日情况汇总 <span class="arw">→</span> 用上了 WorkBuddy <span class="src-tag">问题导向</span></h4>
+                <p>本来豆包就够用。后来要求“做成表格截图反馈”，就得先手工排成文档再截图——十几分钟，但每周五都来一遍。摸索之中，发现了 WorkBuddy。</p>
+                <p class="note">不是 AI 不够聪明，是它交不出能直接发出去的东西。差的正是最后一百米。</p>
+            </div>
+        </div>
+        <div class="src-item">
+            <div class="src-no">02</div>
+            <div class="src-body">
+                <h4>一次督导信息课 <span class="arw">→</span> 持续做交互学件 <span class="src-tag">任务驱动</span></h4>
+                <p>2026 年上的一次督导课，偏理论的内容不好落地，得改成能动手操作的东西。做下来才发现：AI + Web 赋能教学、评、管、研，大有可为（lantu2026.github.io）。</p>
+                <p class="note">起初只为上好一节课，后来长成了一条路。</p>
+            </div>
+        </div>
+        <div class="src-item">
+            <div class="src-no">03</div>
+            <div class="src-body">
+                <h4>新教材发布 <span class="arw">→</span> 开出了 AI 备课项目 <span class="src-tag">任务驱动</span></h4>
+                <p>新教材一来，没有成套教学设计。我把成熟教案、教材 PDF、新课标放进同一个文件夹形成知识库，开任务时选它作空间，提示词写清楚——然后就是开干。</p>
+                <p class="note">这不是“让 AI 写教案”，是“把我二十年的经验喂给它”。</p>
+            </div>
+        </div>
+        <div class="src-item">
+            <div class="src-no">04</div>
+            <div class="src-body">
+                <h4>本地教务班务工作台 <span class="arw">→</span> 小程序上线 <span class="src-tag">需求凝聚</span></h4>
+                <p>单机版自己用还行，可没有数据流转、没有教师协同，总觉得少了点什么。把工作台和想法交给巴迪，多轮互动，加上小程序申请备案——不可能，化作了触手可及。</p>
+                <p class="note">一个工具用久了，你自然会想要“第二个人也能用”。</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== 序章-5 八个源自 下 ===== -->
+<div class="page bg-src2" data-title="源自 ⑤-⑧">
+    <div class="chapter-label anim-up">第二章 · 八次“卡住了”</div>
+    <h2 class="anim-up delay-1">🔧 八个源自（下）</h2>
+    <p class="anim-up delay-2" style="max-width:1020px; margin-bottom:0.5rem;">越往后越难，越往后越不像“一个人能做完的事”。</p>
+    <div class="src-list anim-in delay-2">
+        <div class="src-item">
+            <div class="src-no">05</div>
+            <div class="src-body">
+                <h4>学件散落本地 <span class="arw">→</span> 上了 GitHub <span class="src-tag">问题导向</span></h4>
+                <p>学件一个个做出来，只能躺在硬盘里，没法分享给同事。GitHub 是全球程序员的代码仓库，可它是国外站点，英文加龟速，一直没敢碰。我把痛点说给巴迪，把英文界面一张张截图递过去——居然也达成了目标。</p>
+                <p class="note">我到现在也不算“会 GitHub”，我只是把需求说清楚了。</p>
+            </div>
+        </div>
+        <div class="src-item">
+            <div class="src-no">06</div>
+            <div class="src-body">
+                <h4>知难而退的 NAS <span class="arw">→</span> 校内门户与照片墙落地 <span class="src-tag">需求凝聚</span></h4>
+                <p>网页和应用一发到外网，就涉及安全、隐私，都得脱敏。看着两年前知难而退的 NAS，我又开始了尝试：存储与基本数据服务，校内门户、照片墙、影视库逐一落地，QuickForm、QuickClass 陆续启动。</p>
+                <p class="note">有些事不是当时做不到，是当时还没有一个能陪你一起做的人。</p>
+            </div>
+        </div>
+        <div class="src-item">
+            <div class="src-no">07</div>
+            <div class="src-body">
+                <h4>C 盘爆红 <span class="arw">→</span> 交给巴迪，做好审核 <span class="src-tag">问题导向</span></h4>
+                <p>以前得找软件、下载、安装、试用，还不一定有用，甚至还得付费。现在把情况说清楚，做好审核，轻松搞定。</p>
+                <p class="note">电脑上最烦的那件事，往往也是最容易被自动化的事。</p>
+            </div>
+        </div>
+        <div class="src-item">
+            <div class="src-no">08</div>
+            <div class="src-body">
+                <h4>三屏联动 · AI 改练习 <span class="arw">→</span> 还在路上 <span class="src-tag">兴趣激发</span></h4>
+                <p>常刷头条、B 站，算法总把相关内容推给你，随手转发到 QQ 电脑、分享给豆包，就攒下了。更源自一个判断：AI 改练习能给老师减负，三屏联动是真的实用。</p>
+                <p class="note">痛点、需求、理念的转变，才是 AI 赋能最重要的驱动力。</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== 序章-6 三条规律 ===== -->
+<div class="page bg-rules" data-title="三条规律">
+    <div class="chapter-label anim-up">小结 · 八件事，三句话</div>
+    <h2 class="anim-up delay-1">📐 回头看，规律只有三条</h2>
+    <div class="row anim-in delay-2" style="max-width:1120px;">
+        <div class="card">
+            <h3>01 · 需求是拉，培训是推</h3>
+            <p>八次都不是被推着学的，是被一件事拉着走的。拉得动，推不动——所以今天不讲功能清单，先帮你找到那件拉着你的事。</p>
+        </div>
+        <div class="card">
+            <h3>02 · 每次都只多走半步</h3>
+            <p>豆包 → 豆包加文档 → WorkBuddy；本地台 → 小程序；本地 HTML → GitHub → NAS。没有一次是跳过去的，也没有一次停在原地。</p>
+        </div>
+        <div class="card">
+            <h3>03 · 工具会换，需求不会</h3>
+            <p>该沉淀的不是“我会用哪个软件”，是“我知道我的周五卡在哪”。前者会过期，后者能一直用。</p>
+        </div>
+    </div>
+    <div class="highlight-box amber anim-up delay-4" style="max-width:1120px;">
+        <div class="label">把问题还给台下</div>
+        <p>今天回去不用打开任何软件，只想一件事：<strong style="color:#FFC24A;">我每周都要做、每周都觉得烦、但一直忍着的那件小事，是什么？</strong></p>
+        <p style="margin-top:0.4rem; color:rgba(226,233,246,0.7);">想出来了，你就有了自己的第一个“源自”。接下来这些功能，才轮得到派上用场。</p>
+    </div>
+</div>
+
+<!-- ===== P8 内容概览 ===== -->
 <div class="page bg2" data-title="内容概览">
     <h2 class="anim-up">📋 培训内容一览</h2>
     <div class="timeline anim-in delay-1">
+        <div class="tl-item"><div class="tl-dot" style="background:#FFB347; box-shadow:0 0 10px #FFB347;"></div><div class="tl-content"><h3>序章：原力觉醒与内驱四向 <span class="badge amber" style="font-size:0.7rem;">10 min</span></h3><p>一条越走越亮的路，四个方向，八次真实的“卡住了”——为什么是我先动手</p></div></div>
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>一、认识 WorkBuddy <span class="badge" style="font-size:0.7rem;">6 min</span></h3><p>它是什么、和普通 AI 差在哪、为什么教师需要它</p></div></div>
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>二、三分钟上手 <span class="badge" style="font-size:0.7rem;">6 min</span></h3><p>界面速览、三种模式、一句话任务公式</p></div></div>
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>三、四大能力 + 功能地图 <span class="badge" style="font-size:0.7rem;">10 min</span></h3><p>文档备课 / 数据处理 / 零代码应用 / 自动化，附 12 项能力速查</p></div></div>
@@ -184,7 +401,7 @@
     </div>
 </div>
 
-<!-- ===== P3 WorkBuddy 是什么 ===== -->
+<!-- ===== P9 WorkBuddy 是什么 ===== -->
 <div class="page bg3" data-title="WorkBuddy是什么">
     <div class="chapter-label anim-up">PART 01 · 认识 WorkBuddy</div>
     <h2 class="anim-up delay-1">🤖 它到底是什么？</h2>
@@ -200,7 +417,7 @@
     </div>
 </div>
 
-<!-- ===== P4 为什么教师需要 ===== -->
+<!-- ===== P10 为什么教师需要 ===== -->
 <div class="page bg4" data-title="为什么需要">
     <div class="chapter-label anim-up">PART 01 · 老师的痛，它来解</div>
     <h2 class="anim-up delay-1">💡 传统 vs WorkBuddy</h2>
@@ -217,7 +434,7 @@
     </div>
 </div>
 
-<!-- ===== P5 界面速览 ===== -->
+<!-- ===== P11 界面速览 ===== -->
 <div class="page bg5" data-title="界面速览">
     <div class="chapter-label anim-up">PART 02 · 三分钟上手</div>
     <h2 class="anim-up delay-1">🖥️ 界面速览（打开就认识）</h2>
@@ -234,7 +451,7 @@
     </div>
 </div>
 
-<!-- ===== P6 三种模式 ===== -->
+<!-- ===== P12 三种模式 ===== -->
 <div class="page bg6" data-title="三种模式">
     <div class="chapter-label anim-up">PART 02 · 控好“AI 的胆子”</div>
     <h2 class="anim-up delay-1">🎛️ 三种模式怎么选（重要！）</h2>
@@ -250,7 +467,7 @@
     </div>
 </div>
 
-<!-- ===== P7 任务公式 ===== -->
+<!-- ===== P13 任务公式 ===== -->
 <div class="page bg7" data-title="任务公式">
     <div class="chapter-label anim-up">PART 02 · 高手心法</div>
     <h2 class="anim-up delay-1">🧪 一句话把任务说清楚</h2>
@@ -269,7 +486,7 @@
 风格清新童趣，每页文字不超过6行，用.pptx格式输出。</div>
 </div>
 
-<!-- ===== P8 能力地图12项 ===== -->
+<!-- ===== P14 能力地图12项 ===== -->
 <div class="page bg8" data-title="能力地图">
     <div class="chapter-label anim-up">PART 03 · 功能地图</div>
     <h2 class="anim-up delay-1">🗂️ 12 个你会常用的能力</h2>
@@ -289,7 +506,7 @@
     </div>
 </div>
 
-<!-- ===== P9 能力一 文档三件套 ===== -->
+<!-- ===== P15 能力一 文档三件套 ===== -->
 <div class="page bg9" data-title="能力一·文档备课">
     <div class="chapter-label anim-up">PART 03 · 四大核心能力 · ①</div>
     <h2 class="anim-up delay-1">📝 能力一：文档生成与备课出题</h2>
@@ -304,22 +521,22 @@
     <p class="anim-up delay-5" style="font-size:0.8rem; color:#aac8ff; margin-top:0.5rem;">💡 诀窍：角色+场景+对象+要求+输出格式说全，成果质量提升一个档次</p>
 </div>
 
-<!-- ===== P10 能力二 数据处理 ===== -->
+<!-- ===== P16 能力二 数据处理 ===== -->
 <div class="page bg10" data-title="能力二·数据处理">
     <div class="chapter-label anim-up">PART 03 · 四大核心能力 · ②</div>
     <h2 class="anim-up delay-1">📊 能力二：数据处理与分析</h2>
     <div class="two-col anim-in delay-2">
         <div class="col-half"><h3>🔧 能做什么</h3><p>· 读Excel/Word，跨表批量匹配、迁移、填入</p><p>· 成绩统计、等级换算、数据清洗</p><p>· 数据可视化图表自动生成</p><p>· 教科研获奖、课题等分散数据分类汇总</p></div>
-        <div class="col-half"><h3>🏆 我亲测的案例</h3><p>· <strong style="color:#6CF0C8;">班级学生评语Word→Excel迁移</strong>：读评语文档按姓名精准匹配，批量填入毕业成绩等级表的“综合素质评价”栏</p><p>· 教师发展四大工程获奖数据整理成表</p><p>· 课题申报、教科研获奖数据归档</p></div>
+        <div class="col-half"><h3>🏆 我亲测的案例</h3><p>· <strong style="color:#6CF0C8;">六4班学生评语Word→Excel迁移</strong>：读评语文档按姓名精准匹配，批量填入毕业成绩等级表的“综合素质评价”栏</p><p>· 教师发展四大工程获奖数据整理成表</p><p>· 课题申报、教科研获奖数据归档</p></div>
     </div>
-    <div class="code-box anim-in delay-3"><span class="code-label">💬 示例指令（谨慎分步版）</span>处理两个文件：学生评语.docx 和 毕业成绩等级.xlsx。
+    <div class="code-box anim-in delay-3"><span class="code-label">💬 示例指令（谨慎分步版）</span>处理两个文件：六（4）班学生评语.docx 和 六4毕业成绩等级.xlsx。
 第一步：先只读扫描，按姓名对应关系列出来，确认无误后告诉我，不要写入；
 第二步：确认后把评语填入Excel对应行“综合素质评价”栏；
 第三步：写入完输出校验报告：填了多少条、哪些没匹配上。</div>
     <p class="anim-up delay-4" style="font-size:0.8rem; color:#6CF0C8; margin-top:0.5rem;">⚡ “先扫描→确认→执行→校验”是处理一切“两表对账”型任务的模板</p>
 </div>
 
-<!-- ===== P11 能力三 零代码应用 ===== -->
+<!-- ===== P17 能力三 零代码应用 ===== -->
 <div class="page bg11" data-title="能力三·零代码应用">
     <div class="chapter-label anim-up">PART 03 · 四大核心能力 · ③</div>
     <h2 class="anim-up delay-1">🛠️ 能力三：零代码做本地应用</h2>
@@ -332,7 +549,7 @@
 需输入正确密码才显示完整号码；界面美观、手机端可用、键盘快捷操作。</div>
 </div>
 
-<!-- ===== P12 能力四 自动化 ===== -->
+<!-- ===== P18 能力四 自动化 ===== -->
 <div class="page bg12" data-title="能力四·自动化">
     <div class="chapter-label anim-up">PART 03 · 四大核心能力 · ④</div>
     <h2 class="anim-up delay-1">🔄 能力四：自动化工作流</h2>
@@ -348,7 +565,7 @@
     </div>
 </div>
 
-<!-- ===== P13 案例库速览 ===== -->
+<!-- ===== P19 案例库速览 ===== -->
 <div class="page bg13" data-title="案例库速览">
     <div class="chapter-label anim-up">PART 04 · 实战案例库</div>
     <h2 class="anim-up delay-1">🗂️ 10 个拿来就用的场景</h2>
@@ -367,7 +584,7 @@
     </div>
 </div>
 
-<!-- ===== P14 精选案例 论文去AI味 ===== -->
+<!-- ===== P20 精选案例 论文去AI味 ===== -->
 <div class="page bg14" data-title="案例·论文去AI味">
     <div class="chapter-label anim-up">PART 04 · 精选案例 · 教科研</div>
     <h2 class="anim-up delay-1">✍️ 案例：论文写作与“去 AI 味”</h2>
@@ -384,18 +601,18 @@
     <div class="highlight-box green anim-up delay-5" style="margin-top:0.8rem;"><div class="label">✅ 效果</div><p>把“写得像人 + 经得起评审”两件事拆给AI把关，自己专注在思想和课例的独特性上。</p></div>
 </div>
 
-<!-- ===== P15 精选案例 成绩分析+台账 ===== -->
+<!-- ===== P21 精选案例 成绩分析+台账 ===== -->
 <div class="page bg15" data-title="案例·成绩与台账">
     <div class="chapter-label anim-up">PART 04 · 精选案例 · 数据与处室</div>
     <h2 class="anim-up delay-1">📈 成绩分析 & 处室台账</h2>
     <div class="two-col anim-in delay-2">
-        <div class="col-half"><h3>📊 案例·期末成绩分析</h3><p>把成绩Excel丢给它：算平均分、优秀率、及格率、分数段分布；指出进步明显和需重点关注的学生；生成图表；输出含归因和教学建议的Word质量分析报告。</p><div class="code-box" style="margin-top:0.6rem;"><span class="code-label">💬 指令</span>分析附件《班级期末数学成绩.xlsx》：计算平均分/优秀率(≥90)/及格率(≥60)/分数段；指出进步与需关注学生；生成2-3张图表；输出期末质量分析报告Word，含典型问题归因和下阶段教学建议。</div></div>
+        <div class="col-half"><h3>📊 案例·期末成绩分析</h3><p>把成绩Excel丢给它：算平均分、优秀率、及格率、分数段分布；指出进步明显和需重点关注的学生；生成图表；输出含归因和教学建议的Word质量分析报告。</p><div class="code-box" style="margin-top:0.6rem;"><span class="code-label">💬 指令</span>分析附件《六4班期末数学成绩.xlsx》：计算平均分/优秀率(≥90)/及格率(≥60)/分数段；指出进步与需关注学生；生成2-3张图表；输出期末质量分析报告Word，含典型问题归因和下阶段教学建议。</div></div>
         <div class="col-half"><h3>🏫 案例·处室四大工程</h3><p>基于教师发展处数据台账，按“青蓝携手、城乡牵手、规划引领、名师培育”四大工程整理，输出统计表Excel+校本培训工作总结Word框架，数据处留高亮供核对。</p><div class="code-box good" style="margin-top:0.6rem;"><span class="code-label">💬 指令</span>基于《教师发展处数据台账.xlsx》，整理输出两份：①教科研获奖统计表Excel按级别/类别分类；②校本培训工作总结Word，以四大工程为线索，把台账真实数据填进对应位置，数据处留高亮标记供核对。</div></div>
     </div>
     <p class="anim-up delay-4" style="font-size:0.8rem; color:#6CF0C8; margin-top:0.5rem;">💡 台账数据→统计表+总结初稿一次生成，核对高亮数据后配合去AI味技能润色</p>
 </div>
 
-<!-- ===== P16 实操任务一 ===== -->
+<!-- ===== P22 实操任务一 ===== -->
 <div class="page bg16" data-title="实操任务一">
     <div class="chapter-label anim-up">⭐ 实操任务一</div>
     <h2 class="anim-up delay-1">🛠️ 让 WorkBuddy 帮你备课出题</h2>
@@ -409,7 +626,7 @@
     <div class="highlight-box amber anim-up delay-3"><div class="label">⏱️ 时间：8 分钟，完成一套可用评测练习</div><p>进阶挑战：再让它生成配套的“知识点整理”和“学习单”，凑齐三件套</p></div>
 </div>
 
-<!-- ===== P17 实操任务二 ===== -->
+<!-- ===== P23 实操任务二 ===== -->
 <div class="page bg17" data-title="实操任务二">
     <div class="chapter-label anim-up">⭐ 实操任务二</div>
     <h2 class="anim-up delay-1">📊 数据迁移 / 零代码应用</h2>
@@ -421,7 +638,7 @@
     <p class="anim-up delay-4" style="font-size:0.8rem; color:#6CF0C8; margin-top:0.5rem;">🚀 体验地址：https://www.codebuddy.cn/events/invite?inviteCode=31wjl7ew3xw0u</p>
 </div>
 
-<!-- ===== P18 避坑指南 ===== -->
+<!-- ===== P24 避坑指南 ===== -->
 <div class="page bg18" data-title="避坑指南">
     <div class="chapter-label anim-up">PART 05 · 老司机经验</div>
     <h2 class="anim-up delay-1">⚠️ 避坑指南 6 条</h2>
@@ -435,7 +652,7 @@
     </div>
 </div>
 
-<!-- ===== P19 能力延伸 ===== -->
+<!-- ===== P25 能力延伸 ===== -->
 <div class="page bg19" data-title="能力延伸">
     <div class="chapter-label anim-up">PART 05 · 把 AI 用成“自己的”</div>
     <h2 class="anim-up delay-1">🌐 不止干活，还能“进化”</h2>
@@ -448,7 +665,7 @@
     <div class="highlight-box green anim-up delay-3" style="margin-top:1rem;"><div class="label">🎯 进阶路径</div><p>新手：会用指令干活 → 进阶：装技能扩能力 → 高手：创建自己的技能，把“评语迁移”“学件生成”存成技能，下次一句话复用——这就是把AI经验变成你的“数字资产”。</p></div>
 </div>
 
-<!-- ===== P20 行动清单+结语 ===== -->
+<!-- ===== P26 行动清单+结语 ===== -->
 <div class="page bg20" data-title="行动与结语">
     <h1 class="anim-up">🙏 感谢聆听</h1>
     <p class="anim-up delay-1" style="font-size:1rem; max-width:700px; color:#6CF0C8; line-height:1.8;">
