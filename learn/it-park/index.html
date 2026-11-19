@@ -4,11 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>小学生信息科技乐园 🖥️</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="vendor/tailwind.js"></script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap');
-
-        * { font-family: 'Noto Sans SC', sans-serif; }
+        /* 字体走系统栈，不依赖外部字库：校内断网也有字 */
+        * { font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Source Han Sans SC", "Noto Sans SC", sans-serif; }
 
         body {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
