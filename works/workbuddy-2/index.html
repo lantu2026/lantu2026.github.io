@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>基于 WorkBuddy 的教师数字化工作实战培训（增强版）</title>
+    <title>基于桌面智能体的教师数字化工作实战培训——以 WorkBuddy 为例</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
         html, body {
@@ -222,20 +222,47 @@
 
         @media (max-width: 780px) { .page { padding: 4rem 1.2rem 3.5rem; } h2 { font-size: 1.4rem; margin-bottom: 1rem; } .card { max-width: 100%; } .two-col { flex-direction: column; } }
         .page::-webkit-scrollbar { width: 3px; } .page::-webkit-scrollbar-track { background: #1a1a2e; } .page::-webkit-scrollbar-thumb { background: #4Fb8FF; border-radius: 10px; }
+
+        /* ===== 实操任务四页 ===== */
+        .task-grid { display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap; max-width: 1120px; width: 100%; margin-top: 0.5rem; }
+        .task-card { flex: 1 1 260px; min-width: 245px; max-width: 350px; background: rgba(15,22,45,0.55); border: 1px solid rgba(80,180,255,0.24); border-radius: 1.1rem; padding: 1rem 1.1rem; text-align: left; }
+        .task-card h3 { font-size: 1.02rem; font-weight: 700; color: #6CF0C8; margin-bottom: 0.35rem; }
+        .task-card p { font-size: 0.8rem; line-height: 1.65; color: rgba(235,242,252,0.82); max-width: none; margin: 0 0 0.45rem; }
+        .task-card .observe { font-size: 0.77rem; color: #FFC98A; border-top: 1px dashed rgba(255,179,71,0.3); padding-top: 0.4rem; margin: 0; }
+        .qr-box { display: inline-block; background: #fff; padding: 7px; border-radius: 12px; line-height: 0; }
+        .qr-box img { width: 132px; height: 132px; display: block; border-radius: 5px; }
+        .entry-link { display: inline-block; font-size: 0.78rem; color: #6CF0C8; text-decoration: none; border-bottom: 1px dashed rgba(108,240,200,0.5); word-break: break-all; line-height: 1.5; font-family: Consolas, monospace; }
+        .entry-link:hover { color: #fff; border-bottom-color: #fff; }
+        .link-note { display: block; font-size: 0.72rem; color: rgba(180,210,255,0.65); margin-top: 0.2rem; }
+        .mini-note { font-size: 0.77rem; color: rgba(200,220,245,0.7); margin-top: 0.6rem; line-height: 1.6; }
+        .alt-row { display: flex; gap: 0.7rem; flex-wrap: wrap; justify-content: center; max-width: 1050px; width: 100%; margin-top: 0.5rem; }
+        .alt-chip { flex: 1 1 200px; max-width: 320px; background: rgba(80,180,255,0.08); border: 1px solid rgba(80,180,255,0.24); border-radius: 0.9rem; padding: 0.65rem 0.9rem; text-align: left; }
+        .alt-chip b { display: block; font-size: 0.88rem; color: #aac8ff; margin-bottom: 0.15rem; }
+        .alt-chip span { font-size: 0.76rem; color: rgba(226,233,246,0.78); line-height: 1.55; }
+        .prompt-demo { max-width: 900px; width: 100%; text-align: left; margin-top: 0.6rem; background: rgba(0,0,0,0.32); border: 1px solid rgba(80,180,255,0.25); border-radius: 0.9rem; padding: 0.55rem 0.9rem; }
+        .prompt-demo summary { cursor: pointer; font-size: 0.82rem; color: #4Fb8FF; font-weight: 700; list-style: none; }
+        .prompt-demo summary::before { content: '▸ '; }
+        .prompt-demo[open] summary::before { content: '▾ '; }
+        .prompt-demo pre { font-family: Consolas, 'Microsoft YaHei', monospace; font-size: 0.76rem; line-height: 1.7; color: #b8e994; white-space: pre-wrap; word-break: break-word; max-height: 190px; overflow-y: auto; margin-top: 0.5rem; }
+        .action-btn { display: inline-block; font-size: 0.78rem; color: #0F0E17; background: linear-gradient(135deg, #4Fb8FF, #6CF0C8); border: none; border-radius: 30px; padding: 0.38rem 1rem; font-weight: 700; cursor: pointer; text-decoration: none; margin: 0.5rem 0.35rem 0 0; }
+        .action-btn:hover { filter: brightness(1.12); }
+        .action-btn.ghost { background: transparent; color: #aac8ff; border: 1px solid rgba(80,180,255,0.5); }
+        @media (max-width: 780px) { .task-card { max-width: 100%; } .qr-box img { width: 116px; height: 116px; } }
     </style>
 </head>
 <body>
 
 <div class="nav-bar" id="navBar"></div>
 <div class="hint" id="hintBar">🎯 键盘 → ← / 点击 / 滑动翻页</div>
-<div class="page-num" id="pageNum">1 / 27</div>
+<div class="page-num" id="pageNum">1 / 29</div>
 
 <!-- ===== P1 封面 ===== -->
 <div class="page active bg1" data-title="封面">
     <span class="subtitle anim-up delay-1">🛠️ 教师数字化工作 · 实战培训</span>
-    <h1 class="anim-up delay-2">基于 WorkBuddy 的<br>教师数字化工作实战培训</h1>
+    <h1 class="anim-up delay-2">基于桌面智能体的<br>教师数字化工作实战培训</h1>
+    <p class="anim-up delay-2" style="font-size:clamp(1rem,3vw,1.5rem); color:#6CF0C8; font-weight:600; letter-spacing:1px; margin-top:0.2rem;">—— 以 WorkBuddy 为例</p>
     <p class="anim-up delay-3" style="font-size:1rem; letter-spacing:1px; margin-top:0.5rem;">
-        蓝兔 · 三人行工作室 &nbsp;|&nbsp; 培训时长：55–60 分钟
+        蓝兔 · 三人行工作室 &nbsp;|&nbsp; 培训时长：约 75 分钟（任务三可延至课后）
     </p>
     <p class="anim-up delay-4" style="font-size:0.85rem; color:rgba(180,240,210,0.6); margin-top:0.3rem;">
         从“会用 AI”到“AI 替你干”——说出要求、开始执行、交付完整成果
@@ -247,12 +274,12 @@
     </div>
 </div>
 
-<!-- ===== 序章-1 原力觉醒·海报 ===== -->
+<!-- 02 · 原力觉醒 -->
 <div class="page page-poster bg-spark" data-title="原力觉醒">
     <img src="poster-spark.jpg" alt="原力觉醒 · AI 赋能 · 共赴创造之途">
 </div>
 
-<!-- ===== 序章-2 一条越走越亮的路 ===== -->
+<!-- 03 · 光之路 -->
 <div class="page bg-spark" data-title="光之路">
     <div class="chapter-label anim-up" style="text-align:center; max-width:1120px;">序章 · 原力觉醒</div>
     <h1 class="hero-title anim-up delay-1">原力觉醒 · AI 赋能</h1>
@@ -282,7 +309,7 @@
     </div>
 </div>
 
-<!-- ===== 序章-3 内驱四向 ===== -->
+<!-- 04 · 内驱四向 -->
 <div class="page bg-drive" data-title="内驱四向">
     <div class="chapter-label anim-up">第一章 · 为什么是我先动手</div>
     <h2 class="anim-up delay-1">🧭 内驱四向</h2>
@@ -315,7 +342,7 @@
     </div>
 </div>
 
-<!-- ===== 序章-4 八个源自 上 ===== -->
+<!-- 05 · 源自 ①-④ -->
 <div class="page bg-src1" data-title="源自 ①-④">
     <div class="chapter-label anim-up">第二章 · 八次“卡住了”</div>
     <h2 class="anim-up delay-1">🔧 八个源自（上）</h2>
@@ -356,7 +383,7 @@
     </div>
 </div>
 
-<!-- ===== 序章-5 八个源自 下 ===== -->
+<!-- 06 · 源自 ⑤-⑧ -->
 <div class="page bg-src2" data-title="源自 ⑤-⑧">
     <div class="chapter-label anim-up">第二章 · 八次“卡住了”</div>
     <h2 class="anim-up delay-1">🔧 八个源自（下）</h2>
@@ -397,7 +424,7 @@
     </div>
 </div>
 
-<!-- ===== 序章-6 三条规律 ===== -->
+<!-- 07 · 三条规律 -->
 <div class="page bg-rules" data-title="三条规律">
     <div class="chapter-label anim-up">小结 · 八件事，三句话</div>
     <h2 class="anim-up delay-1">📐 回头看，规律只有三条</h2>
@@ -422,7 +449,7 @@
     </div>
 </div>
 
-<!-- ===== P8 内容概览 ===== -->
+<!-- 08 · 内容概览 -->
 <div class="page bg2" data-title="内容概览">
     <h2 class="anim-up">📋 培训内容一览</h2>
     <div class="timeline anim-in delay-1">
@@ -431,11 +458,59 @@
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>二、三分钟上手 <span class="badge" style="font-size:0.7rem;">6 min</span></h3><p>界面速览、三种模式、一句话任务公式</p></div></div>
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>三、四大能力 + 功能地图 <span class="badge" style="font-size:0.7rem;">10 min</span></h3><p>文档备课 / 数据处理 / 零代码应用 / 自动化，附 12 项能力速查</p></div></div>
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>四、实战案例库（亲测） <span class="badge" style="font-size:0.7rem;">12 min</span></h3><p>评语迁移、值日自动化、论文去 AI 味、成绩分析……提示词可复制</p></div></div>
-        <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>五、实操 + 避坑 + 行动 <span class="badge" style="font-size:0.7rem;">16 min</span></h3><p>两个上手任务、6 条避坑经验、本周就干三件事</p></div></div>
+        <div class="tl-item"><div class="tl-dot" style="background:#6CF0C8; box-shadow:0 0 10px #6CF0C8;"></div><div class="tl-content"><h3>🎯 全程穿插 · 三段实操 <span class="badge green" style="font-size:0.7rem;">25 min</span></h3><p>讲完序章练「体验」，讲完方法练「复现」，讲完能力练「创造」；有讲有练，不堆在最后。任务三可延至课后</p></div></div>
     </div>
 </div>
 
-<!-- ===== P9 WorkBuddy 是什么 ===== -->
+<!-- 09 · 实操总览 -->
+<div class="page bg16" data-title="实操总览">
+    <div class="chapter-label anim-up">PART 05 · 有讲有练</div>
+    <h2 class="anim-up delay-1">🧭 今天练什么：从体验，到做出</h2>
+    <div class="timeline anim-in delay-2">
+        <div class="tl-item"><div class="tl-dot" style="background:#FFB347; box-shadow:0 0 10px #FFB347;"></div><div class="tl-content"><h3>任务一 · 体验 <span class="badge amber" style="font-size:0.7rem;">5 min</span></h3><p>三个入口，亲手点开、各用半分钟。别急着学怎么做，边体验边记：它们各自解决了谁的哪件麻烦事。</p></div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>任务二 · 复现 <span class="badge" style="font-size:0.7rem;">12 min</span></h3><p>打开数字化手册 → 装好 WorkBuddy → 照着提示词做一个工作台 → 觉得满意，发布到资料库。</p></div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><h3>任务三 · 创造 <span class="badge green" style="font-size:0.7rem;">15 min · 可延至课后</span></h3><p>写下自己的一件真实需求 → 写清提示词 → 召唤专家、搜寻技能、连接 ima 或钉钉 → 做一个网页学件。</p></div></div>
+    </div>
+    <div class="highlight-box green anim-up delay-3">
+        <div class="label">一句话，也是今天真正要带走的</div>
+        <p><strong style="color:#6CF0C8;">所有任务，都源自你自己的需求、问题、任务或兴趣。</strong>不是先学工具再找用途，是先有那件「每周都烦」的事，工具才派得上用场——工具会换，需求不会。</p>
+    </div>
+</div>
+
+<!-- 10 · 任务一·体验成果 -->
+<div class="page bg15" data-title="任务一·体验成果">
+    <div class="chapter-label anim-up">⭐ 实操任务一</div>
+    <h2 class="anim-up delay-1">🖐️ 亲手体验三样「已经做出来了」的东西</h2>
+    <div class="task-grid anim-in delay-2">
+        <div class="task-card">
+            <h3>📱 汤小办公小程序</h3>
+            <div style="text-align:center; margin:0.3rem 0 0.5rem;"><div class="qr-box"><img src="assets/tangxiao-office-qr.png" alt="汤小办公小程序码"></div></div>
+            <p>微信扫一扫，体验校内日常怎么跑在手机上。</p>
+            <p class="observe">边体验边想：它替谁省掉了哪一步？</p>
+        </div>
+        <div class="task-card">
+            <h3>🌐 蓝兔数字教学作品集</h3>
+            <a class="entry-link contact-btn" href="https://lantu2026.github.io/" target="_blank" rel="noopener">https://lantu2026.github.io/</a>
+            <span class="link-note">公网可访问 · 手机扫码也能开</span>
+            <p style="margin-top:0.55rem;">20 多件作品，都是真上过课、真用过的东西：教学设计、网页学件、教师手册、资源导航，还有收藏夹。</p>
+            <p class="observe">边体验边想：哪一件，是你也想给自己做的？</p>
+        </div>
+        <div class="task-card">
+            <h3>🏫 汤小一站式校园管理平台</h3>
+            <a class="entry-link contact-btn intranet-only" style="display:none" href="http://192.168.121.154/index.php" target="_blank" rel="noopener">http://192.168.121.154/index.php</a>
+            <span class="public-only" style="display:block;font-size:0.8rem;color:#FFB347;line-height:1.5;">🔒 校内实操请在培训现场获取地址</span>
+            <span class="link-note intranet-only" style="display:none">需连校内网络</span>
+            <p style="margin-top:0.55rem;">门户六个业务栏目、二级分栏、资源文件库、账号权限、每日备份——一个校内应用长什么样。</p>
+            <p class="observe">边体验边想：内容由谁添、谁有权限？</p>
+        </div>
+    </div>
+    <div class="highlight-box amber anim-up delay-3">
+        <div class="label">⏱️ 5 分钟 · 三个入口，都亲手点一遍</div>
+        <p>三样东西的共同点：都不是「学了个软件」的产物，是「有件事卡住了」的产物。练习一律用模拟数据，<strong style="color:#FFB347;">不要放真实学生姓名、电话、成绩</strong>。</p>
+    </div>
+</div>
+
+<!-- 11 · WorkBuddy是什么 -->
 <div class="page bg3" data-title="WorkBuddy是什么">
     <div class="chapter-label anim-up">PART 01 · 认识 WorkBuddy</div>
     <h2 class="anim-up delay-1">🤖 它到底是什么？</h2>
@@ -449,9 +524,19 @@
         <div class="card"><h3>📑 多模态处理</h3><p>文档、表格、PPT、数据分析、图片、视频……一站式搞定。</p><div class="bar-bg"><div class="bar-fill" style="--w:88%"></div></div><p style="font-size:0.7rem; margin-top:0.3rem; color:#aaa;">覆盖范围：广</p></div>
         <div class="card"><h3>💻 本地文件操作</h3><p>授权后能读你电脑文件，批量处理、改名、转换、整理、填表。</p><div class="bar-bg"><div class="bar-fill" style="--w:96%"></div></div><p style="font-size:0.7rem; margin-top:0.3rem; color:#aaa;">省时：极强</p></div>
     </div>
+    <div class="highlight-box green anim-up delay-4" style="margin-top:0.9rem; padding:0.8rem 1.2rem;">
+        <div class="label" style="margin-bottom:0.35rem;">🧭 同类还有谁 · 讲的是「一类」，不是「一个」</div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center; margin-bottom:0.45rem;">
+            <span class="badge green">豆包工作</span>
+            <span class="badge green">千问办公</span>
+            <span class="badge green">DeepSeek Harness（DSH）</span>
+            <span class="badge">WorkBuddy · 今天主讲</span>
+        </div>
+        <p style="font-size:0.83rem;">入口不同、生态不同，但底层是同一件事：<strong style="color:#6CF0C8;">把需求说清楚，让 AI 把活干完、交出成果</strong>。今天以 WorkBuddy 为例走一遍，换个工具，这套思路照样能用。</p>
+    </div>
 </div>
 
-<!-- ===== P10 为什么教师需要 ===== -->
+<!-- 12 · 为什么需要 -->
 <div class="page bg4" data-title="为什么需要">
     <div class="chapter-label anim-up">PART 01 · 老师的痛，它来解</div>
     <h2 class="anim-up delay-1">💡 传统 vs WorkBuddy</h2>
@@ -468,7 +553,7 @@
     </div>
 </div>
 
-<!-- ===== P11 界面速览 ===== -->
+<!-- 13 · 界面速览 -->
 <div class="page bg5" data-title="界面速览">
     <div class="chapter-label anim-up">PART 02 · 三分钟上手</div>
     <h2 class="anim-up delay-1">🖥️ 界面速览（打开就认识）</h2>
@@ -485,7 +570,7 @@
     </div>
 </div>
 
-<!-- ===== P12 三种模式 ===== -->
+<!-- 14 · 三种模式 -->
 <div class="page bg6" data-title="三种模式">
     <div class="chapter-label anim-up">PART 02 · 控好“AI 的胆子”</div>
     <h2 class="anim-up delay-1">🎛️ 三种模式怎么选（重要！）</h2>
@@ -501,7 +586,7 @@
     </div>
 </div>
 
-<!-- ===== 建任务十二步（新增，排在任务公式之前） ===== -->
+<!-- 15 · 建任务十二步 -->
 <div class="page bg-flow" data-title="建任务十二步">
     <div class="chapter-label anim-up">PART 02 · 高手心法</div>
     <h2 class="anim-up delay-1">🧭 建一个任务，走完十二步</h2>
@@ -538,7 +623,7 @@
     </div>
 </div>
 
-<!-- ===== P13 任务公式 ===== -->
+<!-- 16 · 任务公式 -->
 <div class="page bg7" data-title="任务公式">
     <div class="chapter-label anim-up">PART 02 · 高手心法</div>
     <h2 class="anim-up delay-1">🧪 一句话把任务说清楚</h2>
@@ -557,7 +642,37 @@
 风格清新童趣，每页文字不超过6行，用.pptx格式输出。</div>
 </div>
 
-<!-- ===== P14 能力地图12项 ===== -->
+<!-- 17 · 任务二·照着做一遍 -->
+<div class="page bg17" data-title="任务二·照着做一遍">
+    <div class="chapter-label anim-up">⭐ 实操任务二</div>
+    <h2 class="anim-up delay-1">🛠️ 照着做一遍：从手册到一个工作台</h2>
+    <div class="list-items anim-in delay-2">
+        <div class="list-item"><div class="list-num">1</div><div class="list-text"><h4>打开《WorkBuddy 教师数字化手册》</h4><p><span class="intranet-only" style="display:none">校内 <a class="entry-link contact-btn" href="http://192.168.121.154/lantu/works/workbuddy-handbook/" target="_blank" rel="noopener">192.168.121.154/lantu/works/workbuddy-handbook/</a> ｜ </span>公网 <a class="entry-link contact-btn" href="https://lantu2026.github.io/works/workbuddy-handbook/" target="_blank" rel="noopener">lantu2026.github.io/works/workbuddy-handbook/</a></p></div></div>
+        <div class="list-item"><div class="list-num">2</div><div class="list-text"><h4>下载安装 WorkBuddy</h4><p>照手册「三分钟上手」走一遍：装好、登录、新建任务，先说一句「帮我做一个今日待办清单」跑通流程。</p></div></div>
+        <div class="list-item"><div class="list-num">3</div><div class="list-text"><h4>照提示词做一个工作台</h4><p>用现成的《班主任工作台提示词》，把角色、布局、模块、数据、输出格式一次说清——体会「说得越清楚，返工越少」。</p></div></div>
+        <div class="list-item"><div class="list-num">4</div><div class="list-text"><h4>满意，就发布到资料库</h4><p>产物存进资料库，同事能检索、能复用；不满意就追加一句修改指令，别重开任务。</p></div></div>
+    </div>
+    <details class="prompt-demo contact-btn anim-up delay-3">
+        <summary>展开看看：一份「说清楚」的提示词长什么样（完整 129 行可下载）</summary>
+        <pre>请生成一个中小学班主任智能工作台网页应用，具体要求如下：
+
+【整体风格】温润青森绿为主色调，提供 4 套配色一键切换；
+           顶部显示日期、天气、学校名称，响应式适配电脑 / 平板 / 手机。
+【布局结构】左侧可折叠导航（日常工作 + 特色工具），右侧面包屑 + 卡片式内容区，
+           支持拖拽调整卡片顺序。
+【数据管理】内置 20–30 条模拟学生数据；预留 Excel 导入并自动识别列头；
+           支持导出 Excel / PDF；数据本地存储 + 可选云端同步。
+【功能模块】班级全景仪表盘、学生名单、重点关注对象、班委名单、
+           家长通讯录、学生特长档案、学生表现记录……
+【输出要求】单个 HTML 文件，双击即可离线使用；不用真实学生信息。</pre>
+    </details>
+    <div style="margin-top:0.4rem;">
+        <a class="action-btn contact-btn" href="assets/class-workbench-prompt.txt" download="班主任工作台提示词.txt">⬇ 下载完整提示词</a>
+        <span class="mini-note">卡住了怎么办：装得慢、连不上，就先和旁边老师结对看一遍成品。任务二不追求做完，跑通第 1、2 步就算过关。</span>
+    </div>
+</div>
+
+<!-- 18 · 能力地图 -->
 <div class="page bg8" data-title="能力地图">
     <div class="chapter-label anim-up">PART 03 · 功能地图</div>
     <h2 class="anim-up delay-1">🗂️ 12 个你会常用的能力</h2>
@@ -577,7 +692,7 @@
     </div>
 </div>
 
-<!-- ===== P15 能力一 文档三件套 ===== -->
+<!-- 19 · 能力一·文档备课 -->
 <div class="page bg9" data-title="能力一·文档备课">
     <div class="chapter-label anim-up">PART 03 · 四大核心能力 · ①</div>
     <h2 class="anim-up delay-1">📝 能力一：文档生成与备课出题</h2>
@@ -592,7 +707,7 @@
     <p class="anim-up delay-5" style="font-size:0.8rem; color:#aac8ff; margin-top:0.5rem;">💡 诀窍：角色+场景+对象+要求+输出格式说全，成果质量提升一个档次</p>
 </div>
 
-<!-- ===== P16 能力二 数据处理 ===== -->
+<!-- 20 · 能力二·数据处理 -->
 <div class="page bg10" data-title="能力二·数据处理">
     <div class="chapter-label anim-up">PART 03 · 四大核心能力 · ②</div>
     <h2 class="anim-up delay-1">📊 能力二：数据处理与分析</h2>
@@ -607,7 +722,7 @@
     <p class="anim-up delay-4" style="font-size:0.8rem; color:#6CF0C8; margin-top:0.5rem;">⚡ “先扫描→确认→执行→校验”是处理一切“两表对账”型任务的模板</p>
 </div>
 
-<!-- ===== P17 能力三 零代码应用 ===== -->
+<!-- 21 · 能力三·零代码应用 -->
 <div class="page bg11" data-title="能力三·零代码应用">
     <div class="chapter-label anim-up">PART 03 · 四大核心能力 · ③</div>
     <h2 class="anim-up delay-1">🛠️ 能力三：零代码做本地应用</h2>
@@ -620,7 +735,7 @@
 需输入正确密码才显示完整号码；界面美观、手机端可用、键盘快捷操作。</div>
 </div>
 
-<!-- ===== P18 能力四 自动化 ===== -->
+<!-- 22 · 能力四·自动化 -->
 <div class="page bg12" data-title="能力四·自动化">
     <div class="chapter-label anim-up">PART 03 · 四大核心能力 · ④</div>
     <h2 class="anim-up delay-1">🔄 能力四：自动化工作流</h2>
@@ -636,7 +751,7 @@
     </div>
 </div>
 
-<!-- ===== P19 案例库速览 ===== -->
+<!-- 23 · 案例库速览 -->
 <div class="page bg13" data-title="案例库速览">
     <div class="chapter-label anim-up">PART 04 · 实战案例库</div>
     <h2 class="anim-up delay-1">🗂️ 10 个拿来就用的场景</h2>
@@ -655,7 +770,7 @@
     </div>
 </div>
 
-<!-- ===== P20 精选案例 论文去AI味 ===== -->
+<!-- 24 · 案例·论文去AI味 -->
 <div class="page bg14" data-title="案例·论文去AI味">
     <div class="chapter-label anim-up">PART 04 · 精选案例 · 教科研</div>
     <h2 class="anim-up delay-1">✍️ 案例：论文写作与“去 AI 味”</h2>
@@ -672,7 +787,7 @@
     <div class="highlight-box green anim-up delay-5" style="margin-top:0.8rem;"><div class="label">✅ 效果</div><p>把“写得像人 + 经得起评审”两件事拆给AI把关，自己专注在思想和课例的独特性上。</p></div>
 </div>
 
-<!-- ===== P21 精选案例 成绩分析+台账 ===== -->
+<!-- 25 · 案例·成绩与台账 -->
 <div class="page bg15" data-title="案例·成绩与台账">
     <div class="chapter-label anim-up">PART 04 · 精选案例 · 数据与处室</div>
     <h2 class="anim-up delay-1">📈 成绩分析 & 处室台账</h2>
@@ -683,33 +798,28 @@
     <p class="anim-up delay-4" style="font-size:0.8rem; color:#6CF0C8; margin-top:0.5rem;">💡 台账数据→统计表+总结初稿一次生成，核对高亮数据后配合去AI味技能润色</p>
 </div>
 
-<!-- ===== P22 实操任务一 ===== -->
-<div class="page bg16" data-title="实操任务一">
-    <div class="chapter-label anim-up">⭐ 实操任务一</div>
-    <h2 class="anim-up delay-1">🛠️ 让 WorkBuddy 帮你备课出题</h2>
+<!-- 26 · 任务三·从需求出发 -->
+<div class="page bg18" data-title="任务三·从需求出发">
+    <div class="chapter-label anim-up">⭐ 实操任务三 · 课上起步，课后完成</div>
+    <h2 class="anim-up delay-1">🌱 从「我的那件事」出发，做一个网页学件</h2>
     <div class="list-items anim-in delay-2">
-        <div class="list-item"><div class="list-num">1</div><div class="list-text"><h4>打开 WorkBuddy，新建任务</h4><p>登录后点“新建任务”，进入对话界面</p></div></div>
-        <div class="list-item"><div class="list-num">2</div><div class="list-text"><h4>套用万能指令公式</h4><p>身份（命题专家）+ 场景（学科学段课题）+ 要求（题量/分值/难度）+ 输出格式（Word/CSV）</p></div></div>
-        <div class="list-item"><div class="list-num">3</div><div class="list-text"><h4>发送指令，等待执行</h4><p>WorkBuddy 自动规划步骤，逐项产出题目、答案、解析</p></div></div>
-        <div class="list-item"><div class="list-num">4</div><div class="list-text"><h4>查看产物并验收</h4><p>在“结果”区查看文档，不满意可追加修改指令（如“再加5道易错题”）</p></div></div>
-        <div class="list-item"><div class="list-num">5</div><div class="list-text"><h4>下载保存到桌面</h4><p>一键下载 Word/CSV，直接用于课堂或导入问卷星</p></div></div>
+        <div class="list-item"><div class="list-num">1</div><div class="list-text"><h4>先写下自己的一个真实需求</h4><p>回想序章那个问题：我每周都要做、每周都觉得烦、一直忍着的那件小事，是什么？一句话写在纸上，别写成「我想学 AI」。</p></div></div>
+        <div class="list-item"><div class="list-num">2</div><div class="list-text"><h4>用任务公式写出清晰的提示词</h4><p>角色 + 任务 + 对象 + 要求 + 格式。例：<em style="color:#FFC98A; font-style:normal;">「你是小学科学老师，做一个单文件 HTML 的『电路连接』探究学件，含三种接法、即时反馈、可投屏，学生手机扫码也能用。」</em></p></div></div>
+        <div class="list-item"><div class="list-num">3</div><div class="list-text"><h4>把三样帮手叫进来</h4><p>召唤专家定专业口径 → 搜寻技能补上缺的能力 → 连接 ima 或钉钉调出自己的资料，让产物带着你的真实内容。</p></div></div>
+        <div class="list-item"><div class="list-num">4</div><div class="list-text"><h4>做出一个能用、能扫码的网页学件</h4><p>单文件 HTML 最省事：能投影、能发群里、能存进作品集。做完别急着收，先自己点一遍。</p></div></div>
     </div>
-    <div class="highlight-box amber anim-up delay-3"><div class="label">⏱️ 时间：8 分钟，完成一套可用评测练习</div><p>进阶挑战：再让它生成配套的“知识点整理”和“学习单”，凑齐三件套</p></div>
+    <div class="alt-row anim-up delay-3">
+        <div class="alt-chip"><b>🧑‍🏫 召唤专家</b><span>学科、论文、评价……让对口的人替你把专业口径把住。</span></div>
+        <div class="alt-chip"><b>🧩 搜寻技能</b><span>去 AI 味、文档四件套、联网搜索，缺什么装什么。</span></div>
+        <div class="alt-chip"><b>🔌 连接 ima / 钉钉</b><span>调出自己的教案、台账、知识库，产物不再是空壳。</span></div>
+    </div>
+    <div class="highlight-box green anim-up delay-4">
+        <div class="label">🎯 验收标准（比「做完了」更重要）</div>
+        <p>留 30 秒给同桌看一眼你的学件。<strong style="color:#6CF0C8;">没做出来也算完成</strong>——只要你说清了那件需求、写清了那句提示词。练习用模拟数据，不放真实学生信息。</p>
+    </div>
 </div>
 
-<!-- ===== P23 实操任务二 ===== -->
-<div class="page bg17" data-title="实操任务二">
-    <div class="chapter-label anim-up">⭐ 实操任务二</div>
-    <h2 class="anim-up delay-1">📊 数据迁移 / 零代码应用</h2>
-    <div class="two-col anim-in delay-2">
-        <div class="col-half"><h3>任务A：数据迁移（5分钟）</h3><p><span class="step-num">1</span>准备两份文件：一份Word（含文字内容）、一份Excel（需填入的表）</p><p><span class="step-num">2</span>授权WorkBuddy读取文件夹</p><p><span class="step-num">3</span>指令：“读XX.docx，按姓名匹配填入XX.xlsx的指定列，保存”</p><p><span class="step-num">4</span>验收：打开Excel检查填充结果</p></div>
-        <div class="col-half"><h3>任务B：零代码应用（5分钟）</h3><p><span class="step-num">1</span>想一个日常小需求（签到器、抽签、积分榜）</p><p><span class="step-num">2</span>用万能公式描述：“做一个单文件HTML的XX工具，要求……”</p><p><span class="step-num">3</span>等WorkBuddy生成完整代码</p><p><span class="step-num">4</span>下载保存为.html，双击打开即用</p></div>
-    </div>
-    <div class="highlight-box amber anim-up delay-3"><div class="label">💡 关键提醒</div><p>指令里把“文件路径、匹配字段、输出位置”说具体；数据任务务必先备份原文件，验收无误再覆盖。自动化流程先用“定时每周五”试跑一次。</p></div>
-    <p class="anim-up delay-4" style="font-size:0.8rem; color:#6CF0C8; margin-top:0.5rem;">🚀 体验地址：https://www.codebuddy.cn/events/invite?inviteCode=31wjl7ew3xw0u</p>
-</div>
-
-<!-- ===== P24 避坑指南 ===== -->
+<!-- 27 · 避坑指南 -->
 <div class="page bg18" data-title="避坑指南">
     <div class="chapter-label anim-up">PART 05 · 老司机经验</div>
     <h2 class="anim-up delay-1">⚠️ 避坑指南 6 条</h2>
@@ -723,7 +833,7 @@
     </div>
 </div>
 
-<!-- ===== P25 能力延伸 ===== -->
+<!-- 28 · 能力延伸 -->
 <div class="page bg19" data-title="能力延伸">
     <div class="chapter-label anim-up">PART 05 · 把 AI 用成“自己的”</div>
     <h2 class="anim-up delay-1">🌐 不止干活，还能“进化”</h2>
@@ -736,7 +846,7 @@
     <div class="highlight-box green anim-up delay-3" style="margin-top:1rem;"><div class="label">🎯 进阶路径</div><p>新手：会用指令干活 → 进阶：装技能扩能力 → 高手：创建自己的技能，把“评语迁移”“学件生成”存成技能，下次一句话复用——这就是把AI经验变成你的“数字资产”。</p></div>
 </div>
 
-<!-- ===== P26 行动清单+结语 ===== -->
+<!-- 29 · 行动与结语 -->
 <div class="page bg20" data-title="行动与结语">
     <h1 class="anim-up">🙏 感谢聆听</h1>
     <p class="anim-up delay-1" style="font-size:1rem; max-width:700px; color:#6CF0C8; line-height:1.8;">
@@ -748,6 +858,7 @@
         <div class="list-item" style="border-left-color:#aac8ff;"><div class="list-icon">🧩</div><div class="list-text"><h4>本周第三件：沉淀一个自定义技能</h4><p>把“评语迁移”或“学件生成”存成技能，起个名字。下次一句话唤起整套流程——把经验变成数字资产。</p></div></div>
     </div>
     <p class="anim-up delay-3" style="margin-top:1rem; font-size:0.85rem; color:rgba(180,240,210,0.6);">“说出要求，交付成果” · 让 AI 替你干活，把时间还给教育本身</p>
+    <p class="anim-up delay-3" style="margin-top:0.5rem; font-size:0.86rem; color:#FFC98A;">今天三个任务，起点都是你自己的需求、问题、任务或兴趣——<strong>工具会换，那件事不会</strong>。</p>
     <p class="anim-up delay-4" style="font-size:0.8rem; color:rgba(255,255,255,0.35); margin-top:0.3rem;">蓝兔 · 三人行工作室 · 2026</p>
 </div>
 
@@ -792,6 +903,7 @@
     document.body.addEventListener('click', (e) => {
         if (e.target.closest('.nav-dot')) return;
         if (e.target.closest('.contact-btn')) return;
+        if (e.target.closest('a, button, details, .qr-box')) return;
         const x = e.clientX;
         if (x > window.innerWidth * 0.25 && x < window.innerWidth * 0.75) { goToPage(currentIdx + 1); }
         else if (x <= window.innerWidth * 0.25) { goToPage(currentIdx - 1); }
@@ -835,6 +947,15 @@
     }
   });
 }catch(e){}})();
+</script>
+<script>
+/* 双线同源：只有校内 192.168.* 与本地预览才显示校内地址；公网默认隐藏，JS 不执行也不泄露 */
+(function(){
+  var h = location.hostname;
+  if (!(/^192\.168\./.test(h) || h === 'localhost' || h === '127.0.0.1')) return;
+  document.querySelectorAll('.intranet-only').forEach(function(el){ el.style.display = ''; });
+  document.querySelectorAll('.public-only').forEach(function(el){ el.style.display = 'none'; });
+})();
 </script>
 <!-- pf-home:end -->
 </body>
