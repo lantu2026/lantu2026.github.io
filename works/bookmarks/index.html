@@ -25,9 +25,9 @@
   .card .top { display:flex; align-items:center; gap:10px; }
   .card .ico { font-size:24px; }
   .card .title { font-size:16.5px; font-weight:700; color:#222; }
-  .card .badge { font-size:11.5px; color:#165DFF; background:#e8f0ff; border-radius:4px; padding:2px 7px; margin-left:auto; white-space:nowrap; }
+  .card .top .st { margin-left:auto; margin-right:0; }
   .card .note { font-size:13.5px; color:#555; line-height:1.65; }
-  .card .why { font-size:13px; color:#7a5a00; background:#fffbeb; border-radius:6px; padding:8px 10px; line-height:1.6; }
+  .card .why { flex:1 1 auto; font-size:13px; color:#7a5a00; background:#fffbeb; border-radius:6px; padding:8px 10px; line-height:1.6; }
   .card .why::before { content:"💬 用途 "; font-weight:700; }
   .card .foot { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:auto; padding-top:6px; }
   .card .go { display:inline-block; background:#165DFF; color:#fff; text-decoration:none; border-radius:7px; padding:7px 14px; font-size:13.5px; }
@@ -46,6 +46,7 @@
     color:#165DFF; font-size:13px; box-shadow:0 4px 14px #00000018; }
   #pf-home:hover { border-color:#165DFF; }
   #pf-home .pf-ar { font-weight:700; }
+  @media (min-width:641px){ .card .note { min-height:calc(1.65em * 3); } }
   @media (max-width:640px){ body{ padding:20px 16px 56px; } header h1{ font-size:24px; } }
 </style>
 </head>
@@ -87,6 +88,19 @@ const BOOKMARKS = [
     why:'学巴迪的系统打法——手册教上手，蓝皮书教进阶，正好接力。',
     url:'https://workbuddy.homes/', date:'2026-11-06', st:'todo' },
 
+  { cat:'learn', icon:'📗', title:'WorkBuddy 官方文档', note:'腾讯官方产品文档：简介、创建任务、任务管理、任务对话、结果查看，一路按真实操作顺序讲下来。站点是 VitePress，左侧栏可直达任意功能页。',
+    why:'功能改版、报错、找不到入口时，只有官方文档说得准——拿不准先来这儿对一遍。',
+    url:'https://www.workbuddy.cn/docs/workbuddy/Overview', date:'2026-11-27' },
+
+  { cat:'learn', icon:'📐', title:'WorkBuddy X 白皮书', note:'四段路径：从 0 到 1 用起来（CH.01–10）、11 个真实案例（CH.11–21）、把案例变成可复用的系统（CH.22–25）、落到岗位与行业（CH.26–27）；另设 OPC 一人公司专区 6 章。',
+    why:'把零散用法攒成自己的打法时看四段路径；一人当队伍的看 OPC 专区。',
+    url:'https://wbx.sparkx.zone', date:'2026-11-27' },
+
+  { cat:'learn', icon:'📚', title:'苏米的课', note:'多智能体课程站：OpenClaw 16 章、Cherry Studio、Claude Code、小程序、OpenCode，另有 WorkBuddy 27 章。目录页免登录，正文需密码（该公众号已注销）。',
+    why:'当课程地图用——看清每个智能体学哪几章、什么顺序；正文进不去换开源全本。',
+    url:'https://ke.xmsumi.com/', date:'2026-11-27',
+    links:[['开源全本','https://gitcode.com/xianyu110/awesome-openclaw-tutorial']] },
+
   { cat:'learn', icon:'💻', title:'你缺失的那门计算机课', note:'免费在线书：文件管理、装软件、排故障、AI、网络安全、云计算——补的是课本不教的电脑常识，全篇说人话。',
     why:'做电脑第一课、信息科技课时，先看它怎么把「常识」讲成人话。',
     url:'https://www.criwits.top/missing/preamble.html', date:'2026-11-11' },
@@ -113,7 +127,7 @@ const BOOKMARKS = [
     url:'https://www.nobook.com/', date:'2026-11-09' },
 
   { cat:'teach', icon:'🖥️', title:'LearnSite 课堂平台', note:'中小学信息科技课堂平台，温州周老师开创、社区接力维护。学案、班级管理、学生登录一体，开源免费，2.0 有 Windows 一键部署，需自行搭建。',
-    why:'想给信息课搭一个带学案和登录的正式课堂平台时，先试它——专为信息科技课而生。',
+    why:'想给信息课搭带学案和登录的课堂平台，先试它——专为信息科技课而生。',
     url:'https://www.openlearnsite.com/', date:'2026-11-11',
     links:[['Gitee 仓库','https://gitee.com/nylon26/openlearnsite']] },
 
@@ -134,7 +148,7 @@ const BOOKMARKS = [
     url:'https://quickform.cn/', date:'2026-11-11' },
 
   { cat:'make', icon:'🌆', title:'仪绘士 · 画境长廊', note:'一位创作者的 Three.js 场景陈列馆：千人实时小镇、托斯卡纳中世纪城镇、大教堂复原、水墨村落，全部浏览器实时渲染。不是教学资源库。',
-    why:'做 3D 学件前先来看它，知道纯代码能把网页做到什么程度——技术标尺与灵感来源。',
+    why:'做 3D 学件前先看它，知道纯代码能把网页做到什么程度——技术标尺。',
     url:'https://www.yihuishi.com', date:'2026-11-09' },
 
   { cat:'make', icon:'🧩', title:'铜匠实验室', note:'人教版理化生 3D 交互课件，单个 HTML 文件、可离线、可投屏，源码开源（CC BY-NC 4.0）。',
@@ -142,8 +156,8 @@ const BOOKMARKS = [
     url:'https://lab.tongjiang.app', date:'2026-11-09', st:'check',
     links:[['GitHub 仓库','https://github.com/smithjohn78390/tongjiang-lab']] },
 
-  { cat:'make', icon:'🎬', title:'OpenMAIC 多智能体互动课堂', note:'清华 THU-MAIC 出品，MIT 开源。丢一个 PDF 或一句话，生成一整节课：幻灯带配音与板书、测验、交互模拟、PBL，可导出 PPTX 或 HTML。另提供 skill 包，可直接导入 WorkBuddy。',
-    why:'做跨学科互动学件时，让它先出一版带测验和模拟的课，我在上面改，比从空白页开始快。',
+  { cat:'make', icon:'🎬', title:'OpenMAIC 互动课堂', note:'清华 THU-MAIC 出品，MIT 开源。给一个 PDF 或一句话就出一整节课：配音幻灯、测验、交互模拟、PBL，导出 PPTX/HTML，另带 skill 包。',
+    why:'做跨学科学件时让它先出一版带测验与模拟的课，我在上面改，比空白页快。',
     url:'https://open.maic.chat/home', date:'2026-11-11', st:'todo',
     links:[['GitHub 仓库','https://github.com/THU-MAIC/OpenMAIC']] },
 
@@ -175,12 +189,11 @@ function render(){
       ).join('');
       const st = b.st ? '<span class="st ' + b.st + '">' + ST[b.st] + '</span>' : '';
       return '<div class="card">' +
-        '<div class="top"><span class="ico">' + b.icon + '</span><span class="title">' + esc(b.title) + '</span>' +
-        '<span class="badge">' + esc((CATS.find(c => c[0] === b.cat) || ['', '', b.cat])[2]) + '</span></div>' +
+        '<div class="top"><span class="ico">' + b.icon + '</span><span class="title">' + esc(b.title) + '</span>' + st + '</div>' +
         '<div class="note">' + esc(b.note) + '</div>' +
         '<div class="why">' + esc(b.why) + '</div>' +
         '<div class="foot"><a class="go" href="' + b.url + '" target="_blank" rel="noopener">前往 ↗</a>' + links +
-        '<span class="date">' + st + esc(b.date) + '</span></div>' +
+        '<span class="date">' + esc(b.date) + '</span></div>' +
       '</div>';
     }).join('') + '</div>';
   });
